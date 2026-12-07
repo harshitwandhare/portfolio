@@ -620,7 +620,7 @@ export default function Home() {
             </h2>
             <Reveal>
               <p className="text-[length:var(--text-lede)] leading-[1.4]">
-                Open to Summer 2027 SWE and AI/ML internships.
+                Open to Summer 2027 software, product, forward deployed and AI/ML internships.
               </p>
               <ul className="mono mt-8 flex flex-wrap gap-x-10 gap-y-4">
                 <li>

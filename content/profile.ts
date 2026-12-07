@@ -27,7 +27,8 @@ export const identity = {
   // Yosemite-Crew history, and the founder's letter covers the same ground
   // without depending on a profile that no longer exists.
   linkedin: 'https://linkedin.com/in/harshit-wandhare',
-  status: 'Open to Summer 2027 software, product and AI/ML engineering internships',
+  status:
+    'Open to Summer 2027 software, product, forward deployed and AI/ML engineering internships',
   // Replace this file with a real headshot. See public/portrait.README.
   portrait: '/portrait.jpg',
   // No phone number, deliberately, and not merely because one was missing.
@@ -49,9 +50,9 @@ export const summary =
   'Software and product engineer with nearly 3 years shipping production systems, now an M.S. Computer ' +
   'Science student at UT Dallas. Solo-owned the busiest module of a 30-engineer program ' +
   'at Reliance Jio, then owned the full stack of an open-source platform at a 3-person ' +
-  'company. 41 pull requests merged into AWS, Google, Anthropic, NVIDIA and Linux ' +
+  'company. 45 pull requests merged into AWS, Google, Anthropic, NVIDIA and Linux ' +
   'Foundation repositories. ' +
-  'Seeking a Summer 2027 software or AI/ML internship.'
+  'Seeking a Summer 2027 internship in software, product or forward deployed engineering.'
 
 export const hero = {
   // The role, said plainly, directly under the name.
@@ -149,7 +150,7 @@ export const metrics: readonly Metric[] = [
   // own work rather than a project's popularity, and every row is one click
   // away in somebody else's repository.
   {
-    value: '41',
+    value: '45',
     label: 'merged into AWS, Google, Anthropic, NVIDIA and Linux Foundation repos',
     source: 'confirmed',
     // Was a GitHub search URL. Signed out, that page answers to its own
@@ -158,7 +159,7 @@ export const metrics: readonly Metric[] = [
     // claim broken out per repository, and every row there links to the pull
     // request itself.
     href: '#open-source',
-    note: 'See all 41, repo by repo',
+    note: 'See all 45, repo by repo',
   },
   { value: '100K+', label: 'monthly users', source: 'self' },
   { value: 'A*', label: 'top rating, Jio', source: 'document', evidence: '/docs/jio-rating.pdf' },
@@ -340,7 +341,7 @@ export const projects: readonly Project[] = [
         source: 'confirmed',
       },
       {
-        text: 'Early. v0.2.0 ships the receipt log, the trust engine with its hard gates, the daemon and the Claude Code hook for Linux, macOS and Windows. 200+ tests run on all three systems.',
+        text: 'Early. v0.3.0 ships the receipt log, the trust engine with its hard gates, the daemon and the Claude Code hook for Linux, macOS and Windows. 440+ tests run on all three systems.',
         source: 'confirmed',
       },
     ],
@@ -364,9 +365,9 @@ export const projects: readonly Project[] = [
       },
       { text: 'Local-first by design: no user data leaves the machine.', source: 'self' },
       {
-        // 599 collected by pytest today. Written as a floor: the old "~450"
-        // counted test functions and missed every parametrised case.
-        text: '590+ tests, strict static typing, reproducible pinned builds, and CI gates for CodeQL, OpenSSF Scorecard, gitleaks, pip-audit and license compliance.',
+        // 996 collected by pytest on 2026-12-07. Written as a floor: the old
+        // "~450" counted test functions and missed every parametrised case.
+        text: '990+ tests, strict static typing, reproducible pinned builds, and CI gates for CodeQL, OpenSSF Scorecard, gitleaks, pip-audit and license compliance.',
         source: 'confirmed',
       },
     ],
@@ -396,9 +397,9 @@ export const projects: readonly Project[] = [
         source: 'confirmed',
       },
       {
-        // A floor. The suite is at 83 today and only grows, so an exact count
-        // here is a number that goes stale every time a test is added.
-        text: 'Strict static typing, 80+ tests, and behavioural evals gating CI.',
+        // A floor. The suite is at 110 on 2026-12-07 and only grows, so an
+        // exact count here goes stale every time a test is added.
+        text: 'Strict static typing, 100+ tests, and behavioural evals gating CI.',
         source: 'confirmed',
       },
     ],
@@ -505,9 +506,15 @@ export interface Contribution {
  *
  * Every URL here is checked by the link test in e2e/content.spec.ts.
  * Counted per repo with `gh pr list --repo <r> --author harshitwandhare --state merged`
- * on 2026-11-11: 41 upstream merges across six repositories, 35 of them in agent frameworks, and 4 open. Every
- * number below was re-checked against the live merged list on that date, PR by PR, and matched. `gh search prs` is not
- * used for this, it truncates at --limit and has under-reported two repos before.
+ * on 2026-12-07: 45 upstream merges across six repositories, 38 of them in agent
+ * frameworks, and 2 open. Every number below was re-checked against the live merged list
+ * on that date, PR by PR. `gh search prs` is not used for this, it truncates at --limit
+ * and has under-reported two repos before.
+ *
+ * The two subtotals have to agree with each other, which is the check that catches a
+ * stale pair fastest. 38 is awslabs 27 plus adk-go 6 plus a2a-js 5. The remaining 7 are
+ * buffa 4, cosmos-framework 2 and Switchyard 1. GitHub returns 7 for adk-go because 1488
+ * re-lands 1394 on the v1 branch; both rows are listed below, and 6 is the honest count.
  */
 export const openSource = {
   since: 'August 2026',
@@ -686,6 +693,18 @@ export const openSource = {
           url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1258',
           tag: 'tests',
         },
+        {
+          number: 1424,
+          title: 'reject an f-string step_id whose own text breaks the id rule',
+          merged: '2026-11-20',
+          url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1424',
+        },
+        {
+          number: 1423,
+          title: 'keep --with packages when unpinning a constrained install',
+          merged: '2026-11-26',
+          url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1423',
+        },
       ],
     },
     {
@@ -806,6 +825,18 @@ export const openSource = {
           merged: '2026-10-14',
           url: 'https://github.com/a2aproject/a2a-js/pull/770',
         },
+        {
+          number: 791,
+          title: 'include extensions activated while producing the first streamed event',
+          merged: '2026-11-13',
+          url: 'https://github.com/a2aproject/a2a-js/pull/791',
+        },
+        {
+          number: 850,
+          title: "reject client ids longer than the database stores' columns",
+          merged: '2026-11-27',
+          url: 'https://github.com/a2aproject/a2a-js/pull/850',
+        },
       ],
     },
     {
@@ -850,30 +881,34 @@ export const openSource = {
           url: 'https://github.com/NVIDIA/cosmos-framework/pull/219',
           tag: 'performance',
         },
+        {
+          number: 442,
+          title: 'check the FTheta forward slope inside the image, not only at its edge',
+          merged: '2026-12-03',
+          url: 'https://github.com/NVIDIA/cosmos-framework/pull/442',
+        },
       ],
     },
   ] as readonly Contribution[],
-  /** In review. Kept apart from the merged list on purpose. */
+  /**
+   * In review. Kept apart from the merged list on purpose.
+   *
+   * Re-checked against each repository on 2026-12-07, and three of the four
+   * rows that used to sit here were wrong: a2a-js 791 had been merged for
+   * three weeks and belongs above, and a2a-js 806 and Switchyard 856 were
+   * closed. An open list goes stale faster than a merged one, because every
+   * row in it is supposed to stop being true.
+   */
   open: [
-    {
-      repo: 'a2aproject/a2a-js',
-      title: 'include extensions activated while producing the first stream event',
-      url: 'https://github.com/a2aproject/a2a-js/pull/791',
-    },
-    {
-      repo: 'a2aproject/a2a-js',
-      title: 'trim a copy of the task for non-blocking historyLength',
-      url: 'https://github.com/a2aproject/a2a-js/pull/806',
-    },
     {
       repo: 'a2aproject/a2a-js',
       title: 'release the webhook response in DefaultPushNotificationSender',
       url: 'https://github.com/a2aproject/a2a-js/pull/808',
     },
     {
-      repo: 'NVIDIA-NeMo/Switchyard',
-      title: 'report a dropped thinking budget on the way to Responses',
-      url: 'https://github.com/NVIDIA-NeMo/Switchyard/pull/856',
+      repo: 'a2aproject/a2a-js',
+      title: 'include extensions activated while producing the first streamed v0.3 gRPC event',
+      url: 'https://github.com/a2aproject/a2a-js/pull/825',
     },
   ],
 } as const
@@ -882,8 +917,17 @@ export const openSource = {
  * Counted from the list rather than kept beside it, so the headline number and
  * the pull requests under it cannot disagree. They did: the page read 8 for
  * three weeks after the ninth landed.
+ *
+ * A re-land is not counted twice. adk-go 1488 carries 1394 onto the v1 branch,
+ * so GitHub returns seven for that repository and six is the honest number. The
+ * row stays listed, tagged, because it is a real merged pull request; it just
+ * is not a second piece of work. Without this filter the page read 46 beside a
+ * stat that said 45.
  */
-export const mergedPrCount = openSource.repos.reduce((total, repo) => total + repo.merged.length, 0)
+export const mergedPrCount = openSource.repos.reduce(
+  (total, repo) => total + repo.merged.filter((pr) => pr.tag !== 'v1 backport').length,
+  0,
+)
 
 /**
  * The résumé download.
@@ -1052,7 +1096,7 @@ export const story = [
     lat: 49.99,
     lon: 8.25,
     title: 'Three people, one engineer',
-    body: 'A German startup, three people, and I owned the whole stack. Architecture, the web platform, the React Native app on both stores, the FHIR data models, the sign-in, the CI, the cloud. I ran the customer interviews. I hired the second engineer and wrote the specs he built against. The project is open source, and 1,394 commits of it are mine.',
+    body: 'A German startup, three people, and I owned the whole stack. Architecture, the web platform, the React Native app on both stores, the FHIR data models, the sign-in, the CI, the cloud. I ran the requirements interviews, with practising veterinarians, vet nurses, doctors and practice owners. I hired the second engineer and wrote the specs he built against. The project is open source, and 1,394 commits of it are mine.',
   },
   {
     year: '2026',

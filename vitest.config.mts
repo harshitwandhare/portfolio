@@ -2,7 +2,11 @@ import { defineConfig } from 'vitest/config'
 
 export default defineConfig({
   test: {
-    include: ['lib/**/*.test.ts'],
+    // content/ is in here for profile.test.ts, which checks the facts on the
+    // page against each other rather than checking any code. Coverage still
+    // only looks at lib/, below, because content/ is data and a coverage
+    // number over it would mean nothing.
+    include: ['lib/**/*.test.ts', 'content/**/*.test.ts'],
     coverage: {
       provider: 'v8',
       include: ['lib/**/*.ts'],
