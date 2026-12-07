@@ -28,7 +28,7 @@ const TITLE = 'Harshit Wandhare, Software and Product Engineer'
 const DESCRIPTION =
   'Software and product engineer. Nearly three years shipping production web, mobile and backend at scale: ' +
   'enterprise platforms serving 100K+ users at Reliance Jio, then full-stack ownership of an ' +
-  'open-source platform at a three-person startup in Germany. 41 pull requests merged into AWS, Google, ' +
+  'open-source platform at a three-person startup in Germany. 45 pull requests merged into AWS, Google, ' +
   'Anthropic, NVIDIA and Linux Foundation repositories. MS Computer Science at UT Dallas.'
 
 export const metadata: Metadata = {
