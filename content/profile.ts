@@ -27,7 +27,8 @@ export const identity = {
   // Yosemite-Crew history, and the founder's letter covers the same ground
   // without depending on a profile that no longer exists.
   linkedin: 'https://linkedin.com/in/harshit-wandhare',
-  status: 'Open to Summer 2027 software, product, forward deployed and AI/ML engineering internships',
+  status:
+    'Open to Summer 2027 software, product, forward deployed and AI/ML engineering internships',
   // Replace this file with a real headshot. See public/portrait.README.
   portrait: '/portrait.jpg',
   // No phone number, deliberately, and not merely because one was missing.

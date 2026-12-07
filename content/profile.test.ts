@@ -42,11 +42,7 @@ describe('the merged pull request count', () => {
   it('has the agent-framework subtotal add up', () => {
     // 38 of 45, the pair the resumes and the page both state. The three agent
     // frameworks are the AWS orchestrator, Google's ADK and the A2A client.
-    const AGENT = [
-      'awslabs/cli-agent-orchestrator',
-      'google/adk-go',
-      'a2aproject/a2a-js',
-    ]
+    const AGENT = ['awslabs/cli-agent-orchestrator', 'google/adk-go', 'a2aproject/a2a-js']
     const agent = openSource.repos
       .filter((r) => AGENT.includes(r.repo))
       .flatMap((r) => r.merged)
@@ -57,9 +53,7 @@ describe('the merged pull request count', () => {
   })
 
   it('lists no pull request twice', () => {
-    const seen = openSource.repos.flatMap((r) =>
-      r.merged.map((p) => `${r.repo}#${p.number}`),
-    )
+    const seen = openSource.repos.flatMap((r) => r.merged.map((p) => `${r.repo}#${p.number}`))
     expect(new Set(seen).size).toBe(seen.length)
   })
 
@@ -74,13 +68,8 @@ describe('the merged pull request count', () => {
     const today = new Date().toISOString().slice(0, 10)
     for (const repo of openSource.repos) {
       for (const pr of repo.merged) {
-        expect(pr.merged, `${repo.repo}#${pr.number}`).toMatch(
-          /^\d{4}-\d{2}-\d{2}$/,
-        )
-        expect(
-          pr.merged <= today,
-          `${repo.repo}#${pr.number} is dated in the future`,
-        ).toBe(true)
+        expect(pr.merged, `${repo.repo}#${pr.number}`).toMatch(/^\d{4}-\d{2}-\d{2}$/)
+        expect(pr.merged <= today, `${repo.repo}#${pr.number} is dated in the future`).toBe(true)
       }
     }
   })
