@@ -50,7 +50,7 @@ export const summary =
   'Software and product engineer with nearly 3 years shipping production systems, now an M.S. Computer ' +
   'Science student at UT Dallas. Solo-owned the busiest module of a 30-engineer program ' +
   'at Reliance Jio, then owned the full stack of an open-source platform at a 3-person ' +
-  'company. 45 pull requests merged into AWS, Google, Anthropic, NVIDIA and Linux ' +
+  'company. 49 pull requests merged into AWS, Google, Anthropic, NVIDIA and Linux ' +
   'Foundation repositories. ' +
   'Seeking a Summer 2027 internship in software, product or forward deployed engineering.'
 
@@ -150,7 +150,7 @@ export const metrics: readonly Metric[] = [
   // own work rather than a project's popularity, and every row is one click
   // away in somebody else's repository.
   {
-    value: '45',
+    value: '49',
     label: 'merged into AWS, Google, Anthropic, NVIDIA and Linux Foundation repos',
     source: 'confirmed',
     // Was a GitHub search URL. Signed out, that page answers to its own
@@ -159,7 +159,7 @@ export const metrics: readonly Metric[] = [
     // claim broken out per repository, and every row there links to the pull
     // request itself.
     href: '#open-source',
-    note: 'See all 45, repo by repo',
+    note: 'See all 49, repo by repo',
   },
   { value: '100K+', label: 'monthly users', source: 'self' },
   { value: 'A*', label: 'top rating, Jio', source: 'document', evidence: '/docs/jio-rating.pdf' },
@@ -506,13 +506,13 @@ export interface Contribution {
  *
  * Every URL here is checked by the link test in e2e/content.spec.ts.
  * Counted per repo with `gh pr list --repo <r> --author harshitwandhare --state merged`
- * on 2026-12-07: 45 upstream merges across six repositories, 38 of them in agent
+ * on 2026-12-30: 49 upstream merges across six repositories, 42 of them in agent
  * frameworks, and 2 open. Every number below was re-checked against the live merged list
  * on that date, PR by PR. `gh search prs` is not used for this, it truncates at --limit
  * and has under-reported two repos before.
  *
  * The two subtotals have to agree with each other, which is the check that catches a
- * stale pair fastest. 38 is awslabs 27 plus adk-go 6 plus a2a-js 5. The remaining 7 are
+ * stale pair fastest. 42 is awslabs 31 plus adk-go 6 plus a2a-js 5. The remaining 7 are
  * buffa 4, cosmos-framework 2 and Switchyard 1. GitHub returns 7 for adk-go because 1488
  * re-lands 1394 on the v1 branch; both rows are listed below, and 6 is the honest count.
  */
@@ -705,6 +705,33 @@ export const openSource = {
           merged: '2026-11-26',
           url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1423',
         },
+        {
+          number: 1788,
+          title: 'remove the session tmux created when its read-back fails',
+          merged: '2026-12-18',
+          url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1788',
+        },
+        {
+          number: 1807,
+          title:
+            'word the create_session read-back error by what failed and whether cleanup worked',
+          merged: '2026-12-18',
+          url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1807',
+        },
+        {
+          number: 1826,
+          title: 'give each ephemeral step test its own copy of the request body',
+          merged: '2026-12-21',
+          url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/1826',
+          tag: 'tests',
+        },
+        {
+          number: 2064,
+          title: "read the skills example's grep checks from here-strings",
+          merged: '2026-12-27',
+          url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/2064',
+          tag: 'flaky test',
+        },
       ],
     },
     {
@@ -893,7 +920,7 @@ export const openSource = {
   /**
    * In review. Kept apart from the merged list on purpose.
    *
-   * Re-checked against each repository on 2026-12-07, and three of the four
+   * Re-checked against each repository on 2026-12-30 (still open). On 2026-12-07 three of the four
    * rows that used to sit here were wrong: a2a-js 791 had been merged for
    * three weeks and belongs above, and a2a-js 806 and Switchyard 856 were
    * closed. An open list goes stale faster than a merged one, because every
