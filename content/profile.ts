@@ -793,40 +793,6 @@ export const openSource = {
       ],
     },
     {
-      repo: 'anthropics/buffa',
-      href: 'https://github.com/anthropics/buffa/pulls?q=is%3Apr+author%3Aharshitwandhare',
-      what: 'A protobuf implementation in Rust, with editions support and zero-copy views.',
-      language: 'Rust',
-      logo: { src: '/logos/gh-anthropics.png', alt: 'anthropics on GitHub' },
-      merged: [
-        {
-          number: 375,
-          title: 'qualify the core::fmt path in the generated Deserialize impl',
-          merged: '2026-08-29',
-          url: 'https://github.com/anthropics/buffa/pull/375',
-        },
-        {
-          number: 436,
-          title: 'pin bsr-quickstart to one buffa release and check it in CI',
-          merged: '2026-09-12',
-          url: 'https://github.com/anthropics/buffa/pull/436',
-        },
-        {
-          number: 438,
-          title: 'expose the pool ordinal of MessageIndex, EnumIndex and ExtensionIndex',
-          merged: '2026-09-20',
-          url: 'https://github.com/anthropics/buffa/pull/438',
-        },
-        {
-          number: 440,
-          title: 'resolve each stored field once in DynamicMessage::for_each_set',
-          merged: '2026-09-20',
-          url: 'https://github.com/anthropics/buffa/pull/440',
-          tag: 'performance',
-        },
-      ],
-    },
-    {
       repo: 'a2aproject/a2a-js',
       href: 'https://github.com/a2aproject/a2a-js/pulls?q=is%3Apr+author%3Aharshitwandhare',
       what: 'The official JavaScript SDK for the Agent2Agent protocol, which Google donated to the Linux Foundation.',
@@ -867,23 +833,36 @@ export const openSource = {
       ],
     },
     {
-      repo: 'NVIDIA-NeMo/Switchyard',
-      href: 'https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+author%3Aharshitwandhare',
-      what: 'A router that puts one API in front of many inference backends.',
-      language: 'Python',
-      // NVIDIA-NeMo publishes the same avatar as NVIDIA, pixel for pixel, so it
-      // shares the pair rather than carrying a second copy of the same bytes.
-      logo: {
-        src: '/logos/gh-nvidia-dark.png',
-        srcLight: '/logos/gh-nvidia-light.png',
-        alt: 'NVIDIA-NeMo on GitHub',
-      },
+      repo: 'anthropics/buffa',
+      href: 'https://github.com/anthropics/buffa/pulls?q=is%3Apr+author%3Aharshitwandhare',
+      what: 'A protobuf implementation in Rust, with editions support and zero-copy views.',
+      language: 'Rust',
+      logo: { src: '/logos/gh-anthropics.png', alt: 'anthropics on GitHub' },
       merged: [
         {
-          number: 964,
-          title: "don't let an exit line inside a read file fail the read",
-          merged: '2026-10-19',
-          url: 'https://github.com/NVIDIA-NeMo/Switchyard/pull/964',
+          number: 375,
+          title: 'qualify the core::fmt path in the generated Deserialize impl',
+          merged: '2026-08-29',
+          url: 'https://github.com/anthropics/buffa/pull/375',
+        },
+        {
+          number: 436,
+          title: 'pin bsr-quickstart to one buffa release and check it in CI',
+          merged: '2026-09-12',
+          url: 'https://github.com/anthropics/buffa/pull/436',
+        },
+        {
+          number: 438,
+          title: 'expose the pool ordinal of MessageIndex, EnumIndex and ExtensionIndex',
+          merged: '2026-09-20',
+          url: 'https://github.com/anthropics/buffa/pull/438',
+        },
+        {
+          number: 440,
+          title: 'resolve each stored field once in DynamicMessage::for_each_set',
+          merged: '2026-09-20',
+          url: 'https://github.com/anthropics/buffa/pull/440',
+          tag: 'performance',
         },
       ],
     },
@@ -916,11 +895,32 @@ export const openSource = {
         },
       ],
     },
+    {
+      repo: 'NVIDIA-NeMo/Switchyard',
+      href: 'https://github.com/NVIDIA-NeMo/Switchyard/pulls?q=is%3Apr+author%3Aharshitwandhare',
+      what: 'A router that puts one API in front of many inference backends.',
+      language: 'Python',
+      // NVIDIA-NeMo publishes the same avatar as NVIDIA, pixel for pixel, so it
+      // shares the pair rather than carrying a second copy of the same bytes.
+      logo: {
+        src: '/logos/gh-nvidia-dark.png',
+        srcLight: '/logos/gh-nvidia-light.png',
+        alt: 'NVIDIA-NeMo on GitHub',
+      },
+      merged: [
+        {
+          number: 964,
+          title: "don't let an exit line inside a read file fail the read",
+          merged: '2026-10-19',
+          url: 'https://github.com/NVIDIA-NeMo/Switchyard/pull/964',
+        },
+      ],
+    },
   ] as readonly Contribution[],
   /**
    * In review. Kept apart from the merged list on purpose.
    *
-   * Re-checked against each repository on 2026-12-30 (still open). On 2026-12-07 three of the four
+   * Re-checked against each repository on 2026-12-31 (still open). On 2026-12-07 three of the four
    * rows that used to sit here were wrong: a2a-js 791 had been merged for
    * three weeks and belongs above, and a2a-js 806 and Switchyard 856 were
    * closed. An open list goes stale faster than a merged one, because every
