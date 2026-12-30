@@ -40,14 +40,14 @@ describe('the merged pull request count', () => {
   })
 
   it('has the agent-framework subtotal add up', () => {
-    // 38 of 45, the pair the resumes and the page both state. The three agent
+    // 42 of 49, the pair the resumes and the page both state. The three agent
     // frameworks are the AWS orchestrator, Google's ADK and the A2A client.
     const AGENT = ['awslabs/cli-agent-orchestrator', 'google/adk-go', 'a2aproject/a2a-js']
     const agent = openSource.repos
       .filter((r) => AGENT.includes(r.repo))
       .flatMap((r) => r.merged)
       .filter((p) => p.tag !== BACKPORT).length
-    expect(agent).toBe(38)
+    expect(agent).toBe(42)
     // The remainder has to be the other three repositories, nothing stray.
     expect(honest - agent).toBe(7)
   })
