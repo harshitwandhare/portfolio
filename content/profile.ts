@@ -507,7 +507,7 @@ export interface Contribution {
  * Every URL here is checked by the link test in e2e/content.spec.ts.
  * Counted per repo with `gh pr list --repo <r> --author harshitwandhare --state merged`
  * on 2026-12-30: 49 upstream merges across six repositories, 42 of them in agent
- * frameworks, and 3 open. Every number below was re-checked against the live merged list
+ * frameworks, and 4 open. Every number below was re-checked against the live merged list
  * on that date, PR by PR. `gh search prs` is not used for this, it truncates at --limit
  * and has under-reported two repos before.
  *
@@ -941,6 +941,11 @@ export const openSource = {
       repo: 'temporalio/sdk-python',
       title: 'type async update handlers declared with keyword arguments by their result',
       url: 'https://github.com/temporalio/sdk-python/pull/2331',
+    },
+    {
+      repo: 'temporalio/sdk-python',
+      title: 'resend workflow stream polls aborted by a failed workflow task',
+      url: 'https://github.com/temporalio/sdk-python/pull/2333',
     },
   ],
 } as const
