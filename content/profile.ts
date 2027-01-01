@@ -952,6 +952,11 @@ export const openSource = {
       title: 'key the server settings cache on the whole stat signature',
       url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/2266',
     },
+    {
+      repo: 'awslabs/cli-agent-orchestrator',
+      title: 'give the nightly runs two hours and skip coverage in the shuffled one',
+      url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/2267',
+    },
   ],
 } as const
 
