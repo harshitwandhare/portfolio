@@ -920,7 +920,7 @@ export const openSource = {
   /**
    * In review. Kept apart from the merged list on purpose.
    *
-   * Re-checked against each repository on 2026-12-31 (still open). On 2026-12-07 three of the four
+   * Re-checked against each repository on 2027-01-01 (still open). On 2026-12-07 three of the four
    * rows that used to sit here were wrong: a2a-js 791 had been merged for
    * three weeks and belongs above, and a2a-js 806 and Switchyard 856 were
    * closed. An open list goes stale faster than a merged one, because every
@@ -946,6 +946,11 @@ export const openSource = {
       repo: 'temporalio/sdk-python',
       title: 'resend workflow stream polls aborted by a failed workflow task',
       url: 'https://github.com/temporalio/sdk-python/pull/2333',
+    },
+    {
+      repo: 'awslabs/cli-agent-orchestrator',
+      title: 'key the server settings cache on the whole stat signature',
+      url: 'https://github.com/awslabs/cli-agent-orchestrator/pull/2266',
     },
   ],
 } as const
